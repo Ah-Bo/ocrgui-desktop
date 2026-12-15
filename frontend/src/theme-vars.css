@@ -1,0 +1,90 @@
+/* Gruvbox light palette (morhetz/gruvbox). html:root has higher specificity
+   than the :root rule emitted by @map/ui/theme.css, so it wins regardless of
+   CSS import order. html.dark below overrides it in dark mode. */
+html:root {
+  --background: 49 87% 88%; /* bg0 #fbf1c7 */
+  --foreground: 20 5% 22%; /* fg0 #3c3836 */
+  --card: 43 59% 81%; /* bg1 #ebdbb2 */
+  --card-foreground: 20 5% 22%;
+  --muted: 40 40% 73%; /* bg2 #d5c4a1 */
+  --muted-foreground: 26 11% 44%; /* gray #7c6f64 */
+  --table-row-hover: 40 35% 80%;
+  --border: 36 26% 65%; /* #bdae93 */
+  --input: 36 26% 65%;
+  --ring: 36 80% 39%; /* dark yellow #b57614 */
+  --primary: 36 80% 39%;
+  --primary-foreground: 49 87% 88%;
+  --secondary: 40 40% 73%;
+  --secondary-foreground: 20 5% 22%;
+  --accent: 43 59% 81%;
+  --accent-foreground: 20 5% 22%;
+  --destructive: 3 74% 46%; /* red #cc241d */
+  --destructive-foreground: 49 87% 88%;
+
+  --success: 59 70% 35%; /* green #98971a */
+  --success-foreground: 49 87% 88%;
+  --warning: 19 96% 35%; /* orange #af3a03 */
+  --warning-foreground: 49 87% 88%;
+  --info: 188 88% 25%; /* blue #076678 */
+  --info-foreground: 49 87% 88%;
+
+  --ocr-confidence-high: 59 70% 35%;
+  --ocr-confidence-low: 19 96% 35%;
+  --ocr-confidence-error: 3 74% 46%;
+  --ocr-confidence-neutral: 26 11% 44%;
+  --ocr-link: var(--primary);
+
+  --chart-1: 3 74% 46%;
+  --chart-2: 59 70% 35%;
+  --chart-3: 39 73% 49%;
+  --chart-4: 188 88% 25%;
+  --chart-5: 340 40% 45%;
+  --chart-6: 95 33% 40%;
+  --annotation-foreground: 20 5% 22%;
+}
+
+/* Gruvbox dark palette (morhetz/gruvbox), applied by the dark-mode toggle.
+   Use html.dark (higher specificity than .dark) so these values win over the
+   defaults that @map/ui/theme.css emits after this file in the bundle. */
+html.dark {
+  --background: 0 0% 16%; /* bg0 #282828 */
+  --foreground: 43 59% 81%; /* fg0 #ebdbb2 */
+  --card: 20 5% 22%; /* bg1 #3c3836 */
+  --card-foreground: 43 59% 81%;
+  --muted: 20 5% 22%;
+  --muted-foreground: 36 17% 59%; /* gray #a89984 */
+  --table-row-hover: 20 7% 26%;
+  --border: 20 7% 29%; /* bg2 #504945 */
+  --input: 20 7% 29%;
+  --ring: 39 73% 49%; /* yellow #d79921 */
+  --primary: 39 73% 49%;
+  --primary-foreground: 0 0% 16%;
+  --secondary: 20 5% 22%;
+  --secondary-foreground: 43 59% 81%;
+  --accent: 20 7% 29%;
+  --accent-foreground: 43 59% 81%;
+  --destructive: 6 96% 59%; /* red #fb4934 */
+  --destructive-foreground: 0 0% 16%;
+
+  /* Semantic colors remapped to Gruvbox accents. */
+  --success: 61 67% 44%; /* green #b8bb26 */
+  --success-foreground: 0 0% 16%;
+  --warning: 27 98% 55%; /* orange #fe8019 */
+  --warning-foreground: 0 0% 16%;
+  --info: 190 25% 59%; /* blue #83a598 */
+  --info-foreground: 0 0% 16%;
+
+  --ocr-confidence-high: 61 67% 44%;
+  --ocr-confidence-low: 27 98% 55%;
+  --ocr-confidence-error: 6 96% 59%;
+  --ocr-confidence-neutral: 36 17% 59%;
+  --ocr-link: var(--primary);
+
+  --chart-1: 39 73% 49%;
+  --chart-2: 110 34% 62%;
+  --chart-3: 190 25% 59%;
+  --chart-4: 340 44% 68%;
+  --chart-5: 61 67% 44%;
+  --chart-6: 27 98% 55%;
+  --annotation-foreground: 43 59% 81%;
+}
