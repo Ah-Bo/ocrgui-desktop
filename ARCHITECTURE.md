@@ -96,7 +96,7 @@ Portable build (default when `config.json` is beside the exe):
 
 ```
 <app dir>/
-  MiniCPM-OCR.exe
+  OCRGUI.exe
   config.json       # API key / base URL / model, plaintext
   ocr.db            # projects and results
   ocr.db-wal, ocr.db-shm

@@ -138,7 +138,7 @@ func main() {
 	}
 	app := &App{log: handler.Logger()}
 	err = wails.Run(&options.App{
-		Title:  "OCR GUI Wails Spike",
+		Title:  "OCRGUI",
 		Width:  1440,
 		Height: 900,
 		// One handler serves both the UI and /api/*, so the webview has a

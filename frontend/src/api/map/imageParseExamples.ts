@@ -30,7 +30,7 @@ function isCapture(value: unknown): value is ImageParseExampleCapture {
     typeof value.sourcePage === 'number' &&
     Number.isSafeInteger(value.sourcePage) &&
     value.sourcePage >= 1 &&
-    value.model === 'minicpm-ocr' &&
+    value.model === 'ocrgui' &&
     typeof value.capturedAt === 'string' &&
     Number.isFinite(Date.parse(value.capturedAt)) &&
     typeof value.inputSha256 === 'string' &&

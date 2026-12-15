@@ -21,7 +21,7 @@ GOPROXY=https://goproxy.cn,direct GOSUMDB=off CGO_ENABLED=0 \
   wails build -platform windows/amd64 -s -webview2 embed -clean
 ```
 
-Output: `<repo>/build/bin/MiniCPM-OCR.exe`
+Output: `<repo>/build/bin/OCRGUI.exe`
 
 If a custom icon is used, place a square PNG at `<repo>/build/appicon.png`.
 Delete `<repo>/build/windows/icon.ico` before rebuilding so Wails regenerates it.
@@ -31,7 +31,7 @@ Delete `<repo>/build/windows/icon.ico` before rebuilding so Wails regenerates it
 Copy these files into a user-writable folder:
 
 ```
-MiniCPM-OCR.exe
+OCRGUI.exe
 config.json        # copy from config.example.json and fill in the API key
 ```
 
@@ -47,13 +47,13 @@ To build the installer on Windows:
 
 1. Install NSIS.
 2. Copy the generated `build/windows/installer/`, `build/windows/icon.ico`,
-   `build/bin/MiniCPM-OCR.exe` and `build/nsis-source.zip` to a local folder,
+   `build/bin/OCRGUI.exe` and `build/nsis-source.zip` to a local folder,
    or extract `nsis-source.zip`.
 3. Run `build-installer.bat` (or run `makensis` manually).
    NSIS resolves file paths relative to the `.nsi` script, so the binary must be
-   passed as `..\..\bin\MiniCPM-OCR.exe`.
+   passed as `..\..\bin\OCRGUI.exe`.
 
-The generated installer is written to `bin/MiniCPM-OCR-amd64-installer.exe`.
+The generated installer is written to `bin/OCRGUI-amd64-installer.exe`.
 
 An installed build has no `config.json` beside the exe, so data goes to the
 per-user application data directory. This keeps `Program Files` read-only and

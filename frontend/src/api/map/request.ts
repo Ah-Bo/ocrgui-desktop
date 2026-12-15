@@ -19,8 +19,8 @@ if (!localStorage.getItem(TOKEN_KEY)) {
 }
 
 const DEMO_MODEL = {
-  id: 'minicpm-ocr',
-  display_name: 'MiniCPM OCR',
+  id: 'ocrgui',
+  display_name: 'OCRGUI',
   context_window: 112000,
   max_output_tokens: 4096,
   capabilities: {

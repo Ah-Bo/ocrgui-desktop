@@ -1,7 +1,7 @@
 /** App brand constants — the single source of user-visible copy (internal package names @map/* stay unchanged). */
 
 /** Product name. */
-export const APP_NAME = 'MiniCPM-OCR';
+export const APP_NAME = 'OCRGUI';
 
 /** Default browser tab title. */
 export const APP_TITLE = APP_NAME;

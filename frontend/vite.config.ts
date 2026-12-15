@@ -14,7 +14,7 @@ const srcDir = fileURLToPath(new URL('./src', import.meta.url));
 function resolveAppTitle(): string {
   const explicit = process.env.VITE_APP_TITLE?.trim();
   if (explicit) return explicit;
-  return 'MiniCPM-OCR';
+  return 'OCRGUI';
 }
 
 /**

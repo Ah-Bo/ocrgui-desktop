@@ -401,7 +401,7 @@ func (s *HistoryStore) Export(w io.Writer) error {
 	if err != nil {
 		return err
 	}
-	_, _ = io.WriteString(readme, "MiniCPM-OCR history export. Import this zip with the app's import button.\n")
+	_, _ = io.WriteString(readme, "OCRGUI history export. Import this zip with the app's import button.\n")
 	return zw.Close()
 }
 

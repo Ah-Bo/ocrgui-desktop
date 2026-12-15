@@ -1,7 +1,7 @@
 import type { TranslationShape } from '../types';
 
 const zhCN = {
-  title: 'MiniCPM-OCR',
+  title: 'OCRGUI',
   chat: '对话',
   tts: '语音合成',
   realtime: '实时音视频',
@@ -881,7 +881,7 @@ const zhCN = {
 } as const;
 
 const enUS = {
-  title: 'MiniCPM-OCR',
+  title: 'OCRGUI',
   chat: 'Chat',
   tts: 'Text to Speech',
   realtime: 'Realtime Audio & Video',

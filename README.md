@@ -1,4 +1,4 @@
-# MiniCPM-OCR Desktop
+# OCRGUI Desktop
 
 **This project is vibe-coded.** It is a personal backup, not a seriously
 maintained open-source project.
